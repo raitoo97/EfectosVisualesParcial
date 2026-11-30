@@ -49,6 +49,11 @@ public class PlayerController
         _isGrounded = _playerRayCast.CheckGrounded();
         _canMove = _playerRayCast.CheckWall();
         _viewEnemy = _playerRayCast.CheckViewEnemy();
+        if (_isOnCinematic)
+        {
+            _playerRayCast.ClearGlow();
+            return;
+        }
         if (PlayerInputs.instance.InteractAction())
             _playerRayCast.CheckInteract();
         _playerRayCast.CheckGlow();

@@ -63,21 +63,20 @@ public class PlayerRayCast
     public void CheckGlow()
     {
         Ray ray = new Ray(_CamerTransform.position, _CamerTransform.forward);
-        if (Physics.Raycast(ray, out RaycastHit hit, _interactDistance))
+        if (Physics.Raycast(ray, out RaycastHit hit, _interactDistance) &&
+            hit.transform.gameObject.TryGetComponent<InteractiveObject>(out var objectInteract))
         {
-            if (hit.transform.gameObject.TryGetComponent<InteractiveObject>(out var ObjectInteract))
-            {
-                ObjectInteract.Glow(true);
-                _currentGlowObject = ObjectInteract;
-            }
+            objectInteract.Glow(true);
+            _currentGlowObject = objectInteract;
+            return;
         }
-        else
-        {
-            if (_currentGlowObject != null)
-            {
-                _currentGlowObject.Glow(false);
-                _currentGlowObject = null;
-            }
-        }
+        ClearGlow();
+    }
+
+    public void ClearGlow()
+    {
+        if (_currentGlowObject == null) return;
+        _currentGlowObject.Glow(false);
+        _currentGlowObject = null;
     }
 }
