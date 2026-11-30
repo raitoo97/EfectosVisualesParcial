@@ -6,6 +6,7 @@ public class NPCCameraManagerL0 : MonoBehaviour
 {
     [SerializeField] private CinemachineVirtualCamera _npcCamera;
     [SerializeField] private CinemachineVirtualCamera _mainCamera;
+    private PlayerCameraMovement _playerCameraMovement;
     public static NPCCameraManagerL0 Instance;
     private Coroutine deferredPlayerViewCoroutine;
     public Action<string[]> StartDialogue;
@@ -23,6 +24,7 @@ public class NPCCameraManagerL0 : MonoBehaviour
     private void Start()
     {
         _npcCamera = null;
+        _playerCameraMovement = _mainCamera.GetComponent<PlayerCameraMovement>();
     }
     public void ChangeCamera(bool isNPC, string[] lines, CinemachineVirtualCamera currentCamera)
     {
@@ -37,6 +39,9 @@ public class NPCCameraManagerL0 : MonoBehaviour
         }
         else
         {
+            // Player keeps looking where the last camera was looking
+            if (_playerCameraMovement != null)
+                _playerCameraMovement.SnapToDirection(Camera.main.transform.forward);
             if (_npcCamera != null)
                 _npcCamera.Priority = 0;
             _mainCamera.Priority = 10;
