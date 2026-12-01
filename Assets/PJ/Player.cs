@@ -73,7 +73,10 @@ public class Player : MonoBehaviour,ITakeDamage ,IHealthLife
     }
     private void ReloadLevel()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        if (SceneLoader.instance != null)
+            SceneLoader.instance.ReloadCurrentScene();
+        else
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
     public bool IsGrounded { get => _playerController.IsGrounded; }
     public Vector2 MoveVector { get => _playerController.GetMoveVector; }
