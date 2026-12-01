@@ -9,6 +9,7 @@ public class CanvasManager : MonoBehaviour
     [SerializeField]private Text _timer;
     [SerializeField]private TextMeshProUGUI _granades;
     [SerializeField]private TextMeshProUGUI _talkWhitNullText;
+    [SerializeField] private GameObject _interactText;
     [SerializeField]private Slider _healthSlider;
     public static CanvasManager instance;
     private void Awake()
@@ -24,6 +25,7 @@ public class CanvasManager : MonoBehaviour
         GameManager.instance.player.GetComponent<Player>().GetPlayerRecolectObjects.OnBombsCountChanged += UpdateGranades;
         GameManager.instance.player.GetComponent<Player>().GetLife.ChangeLife += UpdateHealth;
         ShowTalkWhitNullText(false);
+        ShowInteractText(false);
     }
     private void OnEnable()
     {
@@ -64,6 +66,11 @@ public class CanvasManager : MonoBehaviour
     public void ShowTalkWhitNullText(bool canInteract)
     {
         _talkWhitNullText.gameObject.SetActive(canInteract);
+    }
+    public void ShowInteractText(bool show)
+    {
+        if (_interactText != null)
+            _interactText.SetActive(show);
     }
     public void ShowTime()
     {

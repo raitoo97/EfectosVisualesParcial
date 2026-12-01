@@ -68,6 +68,9 @@ public class PlayerRayCast
         {
             objectInteract.Glow(true);
             _currentGlowObject = objectInteract;
+            // Show "[E] Interactuar" only if the object can still be used
+            if (CanvasManager.instance != null)
+                CanvasManager.instance.ShowInteractText(objectInteract.CanInteract);
             return;
         }
         ClearGlow();
@@ -75,6 +78,8 @@ public class PlayerRayCast
 
     public void ClearGlow()
     {
+        if (CanvasManager.instance != null)
+            CanvasManager.instance.ShowInteractText(false);
         if (_currentGlowObject == null) return;
         _currentGlowObject.Glow(false);
         _currentGlowObject = null;

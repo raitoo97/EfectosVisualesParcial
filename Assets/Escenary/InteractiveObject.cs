@@ -5,6 +5,7 @@ public abstract class InteractiveObject : MonoBehaviour , IGlow
     protected bool _canUseGlow = true;
     protected bool _canInteract = true;
     private bool _isAlreadySong = false;
+    public bool CanInteract => _canInteract;
     public void Glow(bool ActivateGlow)
     {
         if (!_canUseGlow) return;
