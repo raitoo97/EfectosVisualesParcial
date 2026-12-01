@@ -22,7 +22,10 @@ public class EscapeTimerL0 : MonoBehaviour
         if (timeLeft <= 0f)
         {
             isRunning = false;
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            if (SceneLoader.instance != null)
+                SceneLoader.instance.ReloadCurrentScene();
+            else
+                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
             return;
         }
         UpdateText();

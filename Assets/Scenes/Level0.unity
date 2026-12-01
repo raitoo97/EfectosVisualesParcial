@@ -613611,6 +613611,7 @@ GameObject:
   - component: {fileID: 1966897376}
   - component: {fileID: 1966897375}
   - component: {fileID: 1966897382}
+  - component: {fileID: 1966897383}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -613780,6 +613781,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   panel: {fileID: 585382844}
   hintText: {fileID: 775617793}
+--- !u!114 &1966897383
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1966897374}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 368a39d6cdad2de4081e87c998f69879, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  loadingScreen: {fileID: 2001669693}
+  fadeDuration: 0.5
 --- !u!1 &1968918180
 GameObject:
   m_ObjectHideFlags: 0
@@ -912890,7 +912905,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4505587643438850466}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.002139464, y: -0.9938061, z: 0.10939444, w: 0.01943618}
+  m_LocalRotation: {x: 0.0021394603, y: -0.9938061, z: 0.109394446, w: 0.01943618}
   m_LocalPosition: {x: 0.058675647, y: 1.751764, z: 1.4995184}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
