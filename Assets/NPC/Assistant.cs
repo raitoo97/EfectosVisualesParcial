@@ -23,12 +23,19 @@ public class Assistant : MonoBehaviour
     }
     private void Update()
     {
-        if(isOnDialogue) return;
+        if (isOnDialogue) return;
+        // No talking during cinematics
+        if (IsPlayerOnCinematic()) return;
         if (playerInRange && Input.GetKeyDown(KeyCode.E))
         {
             isOnDialogue = true;
             StartTalking();
         }
+    }
+    private bool IsPlayerOnCinematic()
+    {
+        Player player = GameManager.instance != null ? GameManager.instance.player : null;
+        return player != null && player.GetPlayerController != null && player.GetPlayerController._isOnCinematic;
     }
     private void ChangeTalkingMode()
     {
@@ -61,7 +68,7 @@ public class Assistant : MonoBehaviour
             playerInRange = true;
             OverHere = true;
             _assistantAnimations.SetBool("OverHere", OverHere);
-            CanvasManager.instance.ShowTalkWhitNullText(true);
+            CanvasManager.instance.ShowTalkWhitNullText(!IsPlayerOnCinematic());
         }
     }
     private void OnTriggerExit(Collider other)
