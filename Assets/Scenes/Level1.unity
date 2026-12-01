@@ -5,11 +5,12 @@ OcclusionCullingSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_OcclusionBakeSettings:
-    smallestOccluder: 5
+    smallestOccluder: 3
     smallestHole: 0.25
     backfaceThreshold: 100
-  m_SceneGUID: 00000000000000000000000000000000
-  m_OcclusionCullingData: {fileID: 0}
+  m_SceneGUID: 99c9720ab356a0642a771bea13969a05
+  m_OcclusionCullingData: {fileID: 36300000, guid: 190beb939311dda4f9ce01d1d8aa4309,
+    type: 2}
 --- !u!104 &2
 RenderSettings:
   m_ObjectHideFlags: 0
@@ -366,6 +367,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -642,6 +648,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Variant (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -772,6 +783,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -939,7 +955,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!4 &17213122
 Transform:
@@ -1024,6 +1040,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -1282,6 +1303,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -1441,10 +1467,30 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8385881139557886912, guid: 6ec1ed50e2965f549b22166f6c55e1e4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 8385881139557886914, guid: 6ec1ed50e2965f549b22166f6c55e1e4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 8385881139557886916, guid: 6ec1ed50e2965f549b22166f6c55e1e4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 8385881139557886918, guid: 6ec1ed50e2965f549b22166f6c55e1e4,
         type: 3}
       propertyPath: m_Name
       value: CatWalk Stairs Wide Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 8385881139557886918, guid: 6ec1ed50e2965f549b22166f6c55e1e4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1474,6 +1520,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -1593,6 +1643,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -1974,6 +2029,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (28)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -2325,6 +2385,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -2403,6 +2468,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -2509,6 +2579,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -2793,6 +2867,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -7994,6 +8073,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8211,6 +8295,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant (19)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -8434,6 +8523,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8682,6 +8776,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pipes 06 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 4551697137065323032, guid: 68b56f98a24210a4e82f6c092adcd68e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8809,6 +8908,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -9448,6 +9551,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Rail Long Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 174824422833381163, guid: 2d0412038aee57a4e807339326c06a78,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 3762265156744981816, guid: 2d0412038aee57a4e807339326c06a78,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -9541,6 +9649,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -9949,6 +10062,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pipes 06 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4551697137065323032, guid: 68b56f98a24210a4e82f6c092adcd68e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10107,6 +10225,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -10201,6 +10324,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -10293,6 +10421,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -11010,6 +11142,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1283004760}
     m_Modifications:
+    - target: {fileID: 5786055056678899153, guid: e02a45feff251dc44bcb22375712232e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 5786055057229267670, guid: e02a45feff251dc44bcb22375712232e,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -11292,6 +11429,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11315,6 +11457,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -11553,6 +11700,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -11695,6 +11847,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12044,6 +12201,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12313,6 +12475,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant (22)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -12726,6 +12893,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -13090,6 +13261,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (26)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -13382,6 +13558,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -13758,7 +13938,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &232993673
 Transform:
@@ -13916,6 +14096,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -14223,6 +14407,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14421,6 +14610,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -14550,6 +14744,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14573,6 +14772,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -14817,6 +15021,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14958,6 +15167,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Pillar Variant (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5395872466984877490, guid: 395325e73c566a749ade0b3d2458b3e3,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8987677096694730657, guid: 395325e73c566a749ade0b3d2458b3e3,
         type: 3}
@@ -15102,6 +15316,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Ceiling Closed Variant (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15474,6 +15693,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -15635,6 +15859,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -15886,6 +16115,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -16292,6 +16526,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -16625,6 +16864,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16678,6 +16922,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -17243,6 +17491,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -17501,6 +17754,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Ceiling Closed Variant (35)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18078,6 +18336,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18101,6 +18364,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Pillar Variant (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5395872466984877490, guid: 395325e73c566a749ade0b3d2458b3e3,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8987677096694730657, guid: 395325e73c566a749ade0b3d2458b3e3,
         type: 3}
@@ -18325,6 +18593,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18348,6 +18621,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -18552,6 +18830,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18650,7 +18933,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.093511626, y: -0.75714415, z: 0.13506538, w: -0.6322545}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -14.43, y: 2.385, z: 0.48}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -18753,6 +19036,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -19015,6 +19303,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -19164,6 +19456,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -19187,6 +19484,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Pillar Variant (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5395872466984877490, guid: 395325e73c566a749ade0b3d2458b3e3,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8987677096694730657, guid: 395325e73c566a749ade0b3d2458b3e3,
         type: 3}
@@ -19332,6 +19634,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -19410,6 +19717,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -19509,6 +19821,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1283004760}
     m_Modifications:
+    - target: {fileID: 1682016307663230249, guid: 324f2a5232c3ab4488fe817c9ea94b63,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 1682016308309836802, guid: 324f2a5232c3ab4488fe817c9ea94b63,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -19677,6 +19994,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (19)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -19826,6 +20148,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -19849,6 +20176,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -19970,6 +20302,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -20195,6 +20532,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -20506,6 +20848,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Long Rails Variant (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4027830770826878819, guid: ffc2cb2f030793749953f54b2836e134,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -20579,6 +20926,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Ceiling Closed Variant (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -20817,6 +21169,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -21269,6 +21626,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (27)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21506,6 +21868,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (22)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -21636,6 +22003,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -21998,6 +22370,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -22146,6 +22523,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -22636,6 +23018,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22659,6 +23046,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -22758,6 +23150,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -22864,6 +23261,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -23050,6 +23452,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23128,6 +23535,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -23714,6 +24126,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -24145,6 +24561,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -24776,6 +25197,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Rail Long Variant (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 174824422833381163, guid: 2d0412038aee57a4e807339326c06a78,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3762265156744981816, guid: 2d0412038aee57a4e807339326c06a78,
         type: 3}
@@ -30039,6 +30465,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (22)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -30313,6 +30744,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Rail Long Variant (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 174824422833381163, guid: 2d0412038aee57a4e807339326c06a78,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 3762265156744981816, guid: 2d0412038aee57a4e807339326c06a78,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -30578,6 +31014,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (24)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -30652,6 +31093,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (34)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -30675,6 +31121,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (19)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -35760,6 +36211,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -36108,6 +36564,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -36266,6 +36727,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -36294,6 +36760,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -36901,6 +37372,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -37029,6 +37505,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -42111,6 +42592,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pillar Variant (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5395872466984877490, guid: 395325e73c566a749ade0b3d2458b3e3,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8987677096694730657, guid: 395325e73c566a749ade0b3d2458b3e3,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -42546,6 +43032,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -42906,6 +43397,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -43015,6 +43511,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -43292,6 +43793,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -43601,6 +44107,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -44325,6 +44836,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.z
@@ -44638,6 +45154,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (36)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -44661,6 +45182,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -45384,6 +45910,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -45824,6 +46355,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -45918,6 +46454,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -46011,6 +46552,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -46193,6 +46739,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (22)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -46341,6 +46892,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (32)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -46395,6 +46951,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Pillar 01 Variant (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4779123955596838737, guid: 81be3be79a9cc28438e03eaa6d297138,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8361357335548802370, guid: 81be3be79a9cc28438e03eaa6d297138,
         type: 3}
@@ -46863,6 +47424,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -47349,6 +47915,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -47455,6 +48026,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (04)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -47547,6 +48123,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -47832,6 +48412,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -48380,6 +48965,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -48490,6 +49080,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -48648,6 +49243,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -48837,6 +49437,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -49136,6 +49741,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -49516,6 +50126,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -49663,6 +50278,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -50020,6 +50640,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (25)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -50145,6 +50770,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Pillar 01 Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 4779123955596838737, guid: 81be3be79a9cc28438e03eaa6d297138,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8361357335548802370, guid: 81be3be79a9cc28438e03eaa6d297138,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -50238,6 +50868,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (23)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -50457,6 +51092,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -50612,6 +51252,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 797820052}
     m_Modifications:
+    - target: {fileID: 120374677483410030, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
+    - target: {fileID: 878324377889083692, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
+    - target: {fileID: 1015207419928760404, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
     - target: {fileID: 1356480581165964602, guid: a4b46c301a5f0424390b7b9281c795eb,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -50662,6 +51317,36 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2313193845415027304, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
+    - target: {fileID: 3049947248957216738, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
+    - target: {fileID: 3079754006817198366, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
+    - target: {fileID: 3677154943949457129, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
+    - target: {fileID: 4066608272321033375, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
+    - target: {fileID: 4570350694586597597, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
     - target: {fileID: 4679805685320991434, guid: a4b46c301a5f0424390b7b9281c795eb,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -50671,6 +51356,26 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalPosition.y
       value: -13.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 4917680940094500313, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
+    - target: {fileID: 5363200379178130463, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
+    - target: {fileID: 5884106724160179242, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
+    - target: {fileID: 5982813771637259528, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
       objectReference: {fileID: 0}
     - target: {fileID: 6277849290268056428, guid: a4b46c301a5f0424390b7b9281c795eb,
         type: 3}
@@ -50692,10 +51397,25 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -13.39
       objectReference: {fileID: 0}
+    - target: {fileID: 6571073179263726667, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
+    - target: {fileID: 6972858011212389680, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
+      objectReference: {fileID: 0}
     - target: {fileID: 7937477364430709765, guid: a4b46c301a5f0424390b7b9281c795eb,
         type: 3}
       propertyPath: m_Name
       value: Stairs
+      objectReference: {fileID: 0}
+    - target: {fileID: 8770890121991531132, guid: a4b46c301a5f0424390b7b9281c795eb,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 127
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -51443,6 +52163,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -51660,6 +52385,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -51759,6 +52489,11 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 2932597123102542472, guid: f2e3c86ab331dd24891613a0459ebe01,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -51819,6 +52554,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -51950,6 +52690,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -57028,6 +57773,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -57228,6 +57978,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -57394,6 +58149,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -57656,6 +58415,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -57946,6 +58710,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (28)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -58090,6 +58859,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -58195,6 +58969,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (27)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -58381,6 +59160,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (21)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -58474,6 +59258,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant (23)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -58647,6 +59436,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -58850,6 +59644,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -59428,6 +60227,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -59647,6 +60451,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -60059,6 +60868,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -60240,6 +61053,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Pipes 01 Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 2809627960810927649, guid: 0daadd5e393d8c74eab94b34335f858d,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -60460,6 +61278,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Rail Long Variant (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 174824422833381163, guid: 2d0412038aee57a4e807339326c06a78,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 3762265156744981816, guid: 2d0412038aee57a4e807339326c06a78,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -60553,6 +61376,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -61106,6 +61934,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.z
@@ -61189,6 +62022,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -61313,6 +62151,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Ceiling Closed Variant (37)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -61485,6 +62328,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (26)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -61744,6 +62592,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -61901,6 +62754,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -62326,6 +63184,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -62398,6 +63261,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -63286,6 +64153,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -63499,6 +64371,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Pillar Variant (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5395872466984877490, guid: 395325e73c566a749ade0b3d2458b3e3,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8987677096694730657, guid: 395325e73c566a749ade0b3d2458b3e3,
         type: 3}
@@ -63919,6 +64796,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Long Rails Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 4027830770826878819, guid: ffc2cb2f030793749953f54b2836e134,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -63973,6 +64855,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -64530,6 +65416,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -64928,6 +65819,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (26)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -65302,6 +66198,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -65435,6 +66336,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.y
@@ -65508,6 +66413,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -65743,6 +66653,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (24)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -65836,6 +66751,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -65986,6 +66906,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -66060,6 +66985,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -66082,6 +67012,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -66213,6 +67147,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -66417,6 +67356,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -66491,6 +67435,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Elbow 01 Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 854024724664216801, guid: 3156a3286d068724ba06723d0f2ab37a,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 4431897376253550322, guid: 3156a3286d068724ba06723d0f2ab37a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -66564,6 +67513,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -66636,6 +67589,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -66849,6 +67807,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -67427,6 +68390,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Corner Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 297087113075885737, guid: 06720b45d2599d046a75a68c0454dec8,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 3622071673830438074, guid: 06720b45d2599d046a75a68c0454dec8,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -67555,6 +68523,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -67705,6 +68677,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -67733,6 +68710,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -68031,6 +69013,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -68497,6 +69484,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -68575,6 +69567,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -69296,6 +70293,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (03)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -69472,6 +70474,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -69570,7 +70576,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &1171765047
 Transform:
@@ -69725,6 +70731,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -69899,6 +70909,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -70045,6 +71060,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -70483,6 +71503,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -70580,6 +71605,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -70940,6 +71970,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -71032,6 +72067,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -71157,6 +72196,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -71185,6 +72229,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -71258,6 +72307,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -76140,6 +77193,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -76213,6 +77270,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -76325,6 +77387,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -76823,6 +77890,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (88)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -77004,6 +78076,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -77373,6 +78450,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (17)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -77844,7 +78926,7 @@ Camera:
     width: 1
     height: 1
   near clip plane: 0.3
-  far clip plane: 1000
+  far clip plane: 10
   field of view: 60
   orthographic: 0
   orthographic size: 5
@@ -77913,6 +78995,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Pillar 01 Variant (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4779123955596838737, guid: 81be3be79a9cc28438e03eaa6d297138,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8361357335548802370, guid: 81be3be79a9cc28438e03eaa6d297138,
         type: 3}
@@ -78135,6 +79222,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -78334,6 +79426,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -78500,6 +79597,11 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 2932597123102542472, guid: f2e3c86ab331dd24891613a0459ebe01,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -78554,6 +79656,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Pillar 01 Variant (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4779123955596838737, guid: 81be3be79a9cc28438e03eaa6d297138,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8361357335548802370, guid: 81be3be79a9cc28438e03eaa6d297138,
         type: 3}
@@ -84469,6 +85576,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pipes 05 Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 7388841090428399501, guid: 8266cee70d38cd2419e657a403e8f990,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -84575,6 +85687,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -84748,6 +85865,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -85190,6 +86312,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.z
@@ -85319,6 +86446,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -85348,6 +86480,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -85497,6 +86634,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -86844,6 +87986,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -87481,6 +88628,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -87633,6 +88785,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Ceiling Closed Variant (25)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -87874,6 +89031,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -87952,6 +89114,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -88032,6 +89199,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -88110,6 +89282,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -88383,7 +89560,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &1413096586
 Transform:
@@ -88607,6 +89784,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -88865,6 +90046,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -89014,6 +90200,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -89069,6 +90260,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -89330,6 +90526,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -89550,6 +90751,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -89691,6 +90897,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -89897,6 +91107,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (23)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -90052,6 +91267,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -90075,6 +91295,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -90432,6 +91657,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Ceiling Closed Variant (19)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -90980,6 +92210,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -91008,6 +92243,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -91152,6 +92392,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (23)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -91277,6 +92522,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (19)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -91595,6 +92845,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -91827,6 +93082,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Variant (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -91958,6 +93218,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -92051,6 +93316,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -92233,6 +93503,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Variant (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -92401,6 +93676,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pipes 05 Variant (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7388841090428399501, guid: 8266cee70d38cd2419e657a403e8f990,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -92479,6 +93759,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -93272,6 +94557,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.z
@@ -93631,6 +94921,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -93863,7 +95158,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!4 &1538490726
 Transform:
@@ -94014,6 +95309,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (31)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -94092,6 +95392,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -94319,6 +95624,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -94392,6 +95702,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Ceiling Support Variant (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -94607,6 +95922,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -94629,6 +95949,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -94962,6 +96286,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -94985,6 +96314,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -95115,6 +96449,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -95524,6 +96862,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (33)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -95621,6 +96964,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -95747,6 +97095,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -95992,6 +97345,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pipes 06
       objectReference: {fileID: 0}
+    - target: {fileID: 4551697137065323032, guid: 68b56f98a24210a4e82f6c092adcd68e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -96128,6 +97486,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -96444,6 +97807,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -96573,6 +97941,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -96608,6 +97981,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Pillar Variant (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5395872466984877490, guid: 395325e73c566a749ade0b3d2458b3e3,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8987677096694730657, guid: 395325e73c566a749ade0b3d2458b3e3,
         type: 3}
@@ -96733,6 +98111,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -96957,6 +98339,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -97018,6 +98405,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Rail Long Variant (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 174824422833381163, guid: 2d0412038aee57a4e807339326c06a78,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3762265156744981816, guid: 2d0412038aee57a4e807339326c06a78,
         type: 3}
@@ -97191,6 +98583,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -97296,6 +98692,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -97374,6 +98775,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -97965,6 +99371,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -98138,6 +99549,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -98262,6 +99678,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -98456,6 +99876,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -98580,6 +100004,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -98669,6 +100098,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -98890,6 +100324,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.y
@@ -98963,6 +100401,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -99093,6 +100536,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -99185,6 +100633,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -99337,6 +100790,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -99632,6 +101089,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -99655,6 +101117,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -99729,6 +101196,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -99796,6 +101267,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (22)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -100084,6 +101560,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -100208,6 +101689,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -100231,6 +101717,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -100640,6 +102131,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -100898,6 +102394,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -100982,6 +102483,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -101289,6 +102795,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (23)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -101556,6 +103067,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -101750,6 +103266,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -101842,6 +103362,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -102082,6 +103606,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -107267,6 +108796,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -107649,6 +109183,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (30)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -107689,6 +109228,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -107941,6 +109485,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Ceiling Closed Variant (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -108270,6 +109819,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -108494,6 +110048,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Tee Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 9148365333471404641, guid: 1bd7b372a23d0ee4899919021f2ee961,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -108967,6 +110526,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -109092,6 +110656,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -109275,6 +110844,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Pillar 01 Variant (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4779123955596838737, guid: 81be3be79a9cc28438e03eaa6d297138,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8361357335548802370, guid: 81be3be79a9cc28438e03eaa6d297138,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -109400,6 +110974,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -109474,6 +111052,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -109547,6 +111130,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Pillar Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 5395872466984877490, guid: 395325e73c566a749ade0b3d2458b3e3,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8987677096694730657, guid: 395325e73c566a749ade0b3d2458b3e3,
         type: 3}
@@ -109900,6 +111488,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -109959,6 +111552,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -110047,6 +111645,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -110142,6 +111745,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.z
@@ -110226,6 +111834,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -110299,6 +111912,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -110387,6 +112005,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -110874,6 +112497,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -110952,6 +112580,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -111242,6 +112875,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Catwalk Long Rails Variant (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 4027830770826878819, guid: ffc2cb2f030793749953f54b2836e134,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -111440,6 +113078,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -111824,6 +113467,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -112025,6 +113673,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.y
@@ -112173,7 +113825,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &1878424541
 Transform:
@@ -112454,6 +114106,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -113315,6 +114972,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pipes 04 Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 1005619341175042796, guid: c7b3056dccac1634b998cefc6ae17984,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 4300925199833284863, guid: c7b3056dccac1634b998cefc6ae17984,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -113546,6 +115208,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -113962,6 +115629,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -114419,6 +116091,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -114518,6 +116194,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (19)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -114846,6 +116527,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -115014,6 +116700,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -115107,6 +116798,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -115185,6 +116880,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -115394,6 +117094,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -115417,6 +117122,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall Plain Variant (27)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
@@ -115511,6 +117221,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -115779,6 +117494,11 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 2932597123102542472, guid: f2e3c86ab331dd24891613a0459ebe01,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -115968,6 +117688,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Ceiling Closed Variant (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -116204,6 +117929,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -116434,6 +118164,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -116582,6 +118316,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Layer
       value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2932597123102542472, guid: f2e3c86ab331dd24891613a0459ebe01,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -116802,6 +118541,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -116895,6 +118638,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Rail Long Variant (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 174824422833381163, guid: 2d0412038aee57a4e807339326c06a78,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3762265156744981816, guid: 2d0412038aee57a4e807339326c06a78,
         type: 3}
@@ -117413,6 +119161,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -117732,6 +119485,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Plain Variant (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 4991057582704809842, guid: 6fc8d24a87395314b978ef588a371e97,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8293543320860566881, guid: 6fc8d24a87395314b978ef588a371e97,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -117881,6 +119639,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -117990,6 +119753,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -118095,6 +119863,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Duct Straight Variant (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
@@ -118432,6 +120205,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Catwalk Variant (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 23582761839865601, guid: 529965270eeee614fbef306e87ee6753,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3893522120707104018, guid: 529965270eeee614fbef306e87ee6753,
         type: 3}
@@ -118930,6 +120708,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (25)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -119028,6 +120811,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 936773540178966057, guid: 164a343647a83bb42b576b4a5aa53a90,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 4277099453565682746, guid: 164a343647a83bb42b576b4a5aa53a90,
         type: 3}
@@ -119153,6 +120941,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -119176,6 +120969,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wall (02)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
@@ -119475,6 +121273,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Ceiling Closed Variant (29)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -121281,6 +123084,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Support Variant (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -121429,6 +123236,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -121916,6 +123728,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -122249,6 +124066,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 4493169132288931937, guid: 14548e08de7816d49980d5ffff8c5ddd,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 8439269944298354893, guid: 14548e08de7816d49980d5ffff8c5ddd,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -122559,6 +124381,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Duct Straight Variant (21)
       objectReference: {fileID: 0}
+    - target: {fileID: 5828547715859533470, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 7401789805848050829, guid: 9cea34d0f7a2c96429b702a3cd3a0ff4,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -122740,6 +124567,10 @@ PrefabInstance:
     - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
       propertyPath: m_Name
       value: Wall Support Variant (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5669114960510038, guid: 498e1e08167b06840a8658e65846225a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 3913484999029919301, guid: 498e1e08167b06840a8658e65846225a,
         type: 3}
@@ -123184,6 +125015,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Closed Variant (72)
       objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -123341,6 +125177,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8137807272405981959, guid: 437ce5420f4aac9488aeeb4f17d84ff7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -124239,7 +126080,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!1 &803597100114012294
 GameObject:
@@ -124259,7 +126100,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &803597100114012408
 GameObject:
@@ -124279,7 +126120,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &803597100114012410
 GameObject:
@@ -124297,7 +126138,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!1 &803597100114012412
 GameObject:
@@ -124318,7 +126159,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!33 &803597100115276930
 MeshFilter:
@@ -124838,7 +126679,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &803597100506140691
 GameObject:
@@ -124856,7 +126697,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!1 &803597100506140693
 GameObject:
@@ -124877,7 +126718,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &803597100506140779
 GameObject:
@@ -124911,7 +126752,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!1 &803597100506140783
 GameObject:
@@ -124931,7 +126772,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &803597100506172491
 Transform:
@@ -125393,7 +127234,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &803597100750104994
 GameObject:
@@ -125411,7 +127252,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!1 &803597100750104996
 GameObject:
@@ -125448,7 +127289,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &803597100750105052
 GameObject:
@@ -125466,7 +127307,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!1 &803597100750105054
 GameObject:
@@ -125486,7 +127327,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &803597101607421008
 Transform:
@@ -125599,7 +127440,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!1 &803597101607917618
 GameObject:
@@ -125619,7 +127460,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &803597101607917622
 GameObject:
@@ -125640,7 +127481,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &803597101607917640
 GameObject:
@@ -125676,7 +127517,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &803597101607917646
 GameObject:
@@ -125694,7 +127535,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!33 &803597101608748080
 MeshFilter:
@@ -131123,7 +132964,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!4 &1026796288982831117
 Transform:
@@ -131952,7 +133793,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!4 &2178968060567110935
 Transform:
@@ -141129,7 +142970,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &5225072567949059760
 GameObject:
@@ -141151,7 +142992,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &5225072569286735864
 GameObject:
@@ -141173,7 +143014,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &5252316731250716056
 Transform:
@@ -141403,7 +143244,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &5314214476985922992
 GameObject:
@@ -141419,7 +143260,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &5314214477527456330
 GameObject:
@@ -141435,7 +143276,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &5334762767404252406
 GameObject:
@@ -142050,7 +143891,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 20
   m_IsActive: 1
 --- !u!4 &5914092009426772116
 Transform:
@@ -143074,7 +144915,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &6833710814392583298
 GameObject:
@@ -144771,7 +146612,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &8568561628797030796
 GameObject:
@@ -144789,7 +146630,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &8568561629355425398
 GameObject:
@@ -144807,7 +146648,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!1 &8587841555576323274
 GameObject:
@@ -144951,6 +146792,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Pillar Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 5395872466984877490, guid: 395325e73c566a749ade0b3d2458b3e3,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 8987677096694730657, guid: 395325e73c566a749ade0b3d2458b3e3,
         type: 3}
