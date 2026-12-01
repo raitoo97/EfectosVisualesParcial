@@ -35,7 +35,8 @@ public class EscapeTimerL0 : MonoBehaviour
     {
         int minutes = Mathf.FloorToInt(timeLeft / 60f);
         int seconds = Mathf.FloorToInt(timeLeft % 60f);
-        timerText.text = $"{minutes:00}:{seconds:00}";
+        int hundredths = Mathf.FloorToInt(timeLeft * 100f % 100f);
+        timerText.text = $"{minutes:00}:{seconds:00}:{hundredths:00}";
     }
     private void PlayTick()
     {

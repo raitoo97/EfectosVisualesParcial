@@ -40,7 +40,10 @@ public class MainMenu : MonoBehaviour
     {
         SoundManager.Instance?.PlayClipMenu(SoundManager.Instance.GetAudioClip("UIConfirmButton"), 0.5f, false);
         yield return new WaitForSeconds(0.1f);
-        SceneManager.LoadScene(1);
+        if (SceneLoader.instance != null)
+            SceneLoader.instance.LoadScene(1);
+        else
+            SceneManager.LoadScene(1);
     }
     IEnumerator QuitCorutine()
     {
