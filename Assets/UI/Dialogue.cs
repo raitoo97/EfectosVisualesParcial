@@ -18,6 +18,7 @@ public class Dialogue : MonoBehaviour
     }
     void Update()
     {
+        if (Time.timeScale == 0f) return;
         if (Input.GetKeyDown(KeyCode.E) && this.gameObject.activeSelf)
         {
             if (_text.text == currentLines[index])

@@ -30,6 +30,7 @@ public class GameManager : MonoBehaviour
     void Start()
     {
         _glowMaterial.SetInt("_ActivateOutLine", 0);
+        AudioListener.pause = false;
         Time.timeScale = 1f;
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;

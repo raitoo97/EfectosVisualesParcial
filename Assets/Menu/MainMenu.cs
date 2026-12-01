@@ -11,6 +11,8 @@ public class MainMenu : MonoBehaviour
     private bool _isExitGameActivate;
     void Start()
     {
+        Time.timeScale = 1f;
+        AudioListener.pause = false;
         startGameButon.onClick.AddListener(StartGame);
         ExitButton.onClick.AddListener(QuitGame);
         Cursor.lockState = CursorLockMode.None;
