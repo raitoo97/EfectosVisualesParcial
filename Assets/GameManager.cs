@@ -30,6 +30,7 @@ public class GameManager : MonoBehaviour
     void Start()
     {
         _glowMaterial.SetInt("_ActivateOutLine", 0);
+        Time.timeScale = 1f;
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
         InitializeGameStart();

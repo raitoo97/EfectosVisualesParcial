@@ -5,6 +5,7 @@ public class ThrowBomb : MonoBehaviour
     public Transform _ThrowPoint;
     void Update()
     {
+        if (Time.timeScale == 0f) return;
         if (Input.GetKeyDown(KeyCode.F))
         {
             var inventory = GameManager.instance.player.GetComponent<Player>().GetPlayerRecolectObjects;
