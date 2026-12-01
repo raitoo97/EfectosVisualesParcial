@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.Playables;
 public class EscapeTimerL0 : MonoBehaviour
 {
     [SerializeField] private float duration = 60f;
@@ -8,6 +9,9 @@ public class EscapeTimerL0 : MonoBehaviour
     private float timeLeft;
     private bool isRunning;
     private int lastSecond = -1;
+    [Header("Explosion cinematic")]
+    [SerializeField] private PlayableDirector explosionCinematic;
+    [SerializeField] private Transform interiorCamera;
     public void StartTimer()
     {
         timeLeft = duration;
@@ -22,7 +26,15 @@ public class EscapeTimerL0 : MonoBehaviour
         if (timeLeft <= 0f)
         {
             isRunning = false;
-            if (SceneLoader.instance != null)
+            timerText.gameObject.SetActive(false);
+            if (explosionCinematic != null)
+            {
+                // First shot starts exactly where the player is looking
+                if (interiorCamera != null && Camera.main != null)
+                    interiorCamera.SetPositionAndRotation(Camera.main.transform.position, Camera.main.transform.rotation);
+                explosionCinematic.Play();
+            }
+            else if (SceneLoader.instance != null)
                 SceneLoader.instance.ReloadCurrentScene();
             else
                 SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
