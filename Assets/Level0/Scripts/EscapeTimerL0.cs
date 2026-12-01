@@ -41,4 +41,9 @@ public class EscapeTimerL0 : MonoBehaviour
         lastSecond = currentSecond;
         SoundManager.Instance?.PlayClip(SoundManager.Instance.GetAudioClip("Tick"), 0.1f, false);
     }
+    public void StopTimer()
+    {
+        isRunning = false;
+        timerText.gameObject.SetActive(false);
+    }
 }
