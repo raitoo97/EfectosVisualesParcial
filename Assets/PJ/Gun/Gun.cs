@@ -14,6 +14,7 @@ public class Gun : MonoBehaviour
     }
     private void Update()
     {
+        if (Time.timeScale == 0f) return;
         _gunShoot?.OnUpdate();
         var IsShooting = PlayerInputs.instance.ShootAction();
         var IsRunning = PlayerInputs.instance.RunAction();

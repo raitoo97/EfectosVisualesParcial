@@ -11,6 +11,8 @@ public class MainMenu : MonoBehaviour
     private bool _isExitGameActivate;
     void Start()
     {
+        Time.timeScale = 1f;
+        AudioListener.pause = false;
         startGameButon.onClick.AddListener(StartGame);
         ExitButton.onClick.AddListener(QuitGame);
         Cursor.lockState = CursorLockMode.None;
@@ -27,7 +29,7 @@ public class MainMenu : MonoBehaviour
         if (_isStartGameActivate) return;
         _isStartGameActivate = true;
         startGameButon.interactable = false;
-        StartCoroutine(GoLevelCorutine());
+        StartCoroutine(GoLevelCorutine(1));
     }
     private void QuitGame()
     {
@@ -36,14 +38,20 @@ public class MainMenu : MonoBehaviour
         ExitButton.interactable = false;
         StartCoroutine(QuitCorutine());
     }
-    IEnumerator GoLevelCorutine()
+    public void LoadLevel(int buildIndex)
+    {
+        if (_isStartGameActivate) return;
+        _isStartGameActivate = true;
+        StartCoroutine(GoLevelCorutine(buildIndex));
+    }
+    IEnumerator GoLevelCorutine(int buildIndex)
     {
         SoundManager.Instance?.PlayClipMenu(SoundManager.Instance.GetAudioClip("UIConfirmButton"), 0.5f, false);
         yield return new WaitForSeconds(0.1f);
         if (SceneLoader.instance != null)
-            SceneLoader.instance.LoadScene(1);
+            SceneLoader.instance.LoadScene(buildIndex);
         else
-            SceneManager.LoadScene(1);
+            SceneManager.LoadScene(buildIndex);
     }
     IEnumerator QuitCorutine()
     {
