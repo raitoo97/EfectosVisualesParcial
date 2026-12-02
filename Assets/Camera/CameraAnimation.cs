@@ -13,7 +13,7 @@ public class CameraAnimation : MonoBehaviour
     private void Update()
     {
         var moveVector = GameManager.instance.player.MoveVector;
-        if (PlayerInputs.instance.RunAction() && moveVector != Vector2.zero && !GameManager.instance.player.GetPlayerController.IsUnderAcid)
+        if (PlayerInputs.instance.RunAction() && moveVector != Vector2.zero && !GameManager.instance.player.GetPlayerController.IsUnderAcid && !GameManager.instance.player.GetPlayerController._isOnCinematic)
         {
             if (_coroutineFov != null)
                 StopCoroutine(_coroutineFov);
