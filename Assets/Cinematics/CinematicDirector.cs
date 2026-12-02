@@ -116,6 +116,10 @@ public class CinematicDirector : MonoBehaviour
     {
         _firstCinematic.CloseBossDoor();
     }
+    public void FinishFirstCinematic()
+    {
+        _firstCinematic.FinishCinematic();
+    }
     #endregion
     #region SecondCinematic
     public void SpawnEnemies()

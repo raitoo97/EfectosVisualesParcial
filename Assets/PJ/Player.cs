@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections;
 [RequireComponent(typeof(Rigidbody))]
 [RequireComponent(typeof(PlayerInputs))]
 public class Player : MonoBehaviour,ITakeDamage ,IHealthLife
@@ -23,6 +24,9 @@ public class Player : MonoBehaviour,ITakeDamage ,IHealthLife
     [Header("Life")]
     [SerializeField]private float _maxHealth;
     private Life _life;
+    [Header("Death")]
+    [SerializeField] private float _deathDelay = 1.5f;
+    private bool _isDead;
     [Header("Inventory")]
     private PlayerRecolectObjects _playerRecolectObjects;
     private int _initBombs = 3;
@@ -65,11 +69,34 @@ public class Player : MonoBehaviour,ITakeDamage ,IHealthLife
     public void TakeDamage(float damage)
     {
         if(GetPlayerController._isOnCinematic) return;
-        _life.TakeDamage(damage, ReloadLevel);
+        _life.TakeDamage(damage, Die);
     }
     public void HealthLife(float amount)
     {
         _life.Heal(amount);
+    }
+    private void Die()
+    {
+        // Life can call this many times: only die once
+        if (_isDead) return;
+        _isDead = true;
+        StartCoroutine(DeathRoutine());
+    }
+    private IEnumerator DeathRoutine()
+    {
+        // Freeze the player: no movement, no mouse look, no more damage
+        _playerController._isOnCinematic = true;
+        Rigidbody rb = GetComponent<Rigidbody>();
+        rb.velocity = new Vector3(0f, rb.velocity.y, 0f);
+        // Hide the weapon (same object the cinematics hide)
+        Gun gun = FindObjectOfType<Gun>();
+        if (gun != null) gun.gameObject.SetActive(false);
+        // The camera falls to the floor, to the side
+        PlayerCameraMovement cameraMovement = FindObjectOfType<PlayerCameraMovement>();
+        if (cameraMovement != null) cameraMovement.PlayDeathFall();
+        // Stay on the floor a moment, then the usual loading screen
+        yield return new WaitForSeconds(_deathDelay);
+        ReloadLevel();
     }
     private void ReloadLevel()
     {
