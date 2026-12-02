@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 public class PortalL0 : MonoBehaviour
 {
     [SerializeField] private string nextScene = "Level1";
+    [SerializeField] private int nextSceneIndex = 2;
     [SerializeField] private CanvasGroup loadingScreen;
     [SerializeField] private float fadeDuration = 0.5f;
     [SerializeField] private EscapeTimerL0 escapeTimer;
@@ -12,7 +13,14 @@ public class PortalL0 : MonoBehaviour
     {
         if (isLoading || other.gameObject.layer != 6) return;
         isLoading = true;
-        StartCoroutine(LoadNextScene());
+        // Stop the escape timer so it can't reload the level while loading
+        if (escapeTimer != null)
+            escapeTimer.StopTimer();
+        // Shared loader: fade + loading bar. The old routine is only a backup
+        if (SceneLoader.instance != null)
+            SceneLoader.instance.LoadScene(nextSceneIndex);
+        else
+            StartCoroutine(LoadNextScene());
     }
     private IEnumerator LoadNextScene()
     {
