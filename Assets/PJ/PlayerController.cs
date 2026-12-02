@@ -107,6 +107,13 @@ public class PlayerController
     public void SetUnderAcid(bool value)
     {
         _isUnderAcid = value;
+        // Leaving the water: cancel the dash and its horizontal speed, so the player doesn't keep flying on land
+        if (!value && _playerBodyMovement != null)
+        {
+            _isDashing = false;
+            Rigidbody rb = _playerBodyMovement.GetRigidbody();
+            rb.velocity = new Vector3(0f, rb.velocity.y, 0f);
+        }
     }
     public void Disable()
     {
