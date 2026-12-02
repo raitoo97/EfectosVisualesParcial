@@ -6,6 +6,8 @@ public static class PathFinding
     {
         Node startNode = NodeManager.GetClosetNode(start);
         Node endNode = NodeManager.GetClosetNode(goal);
+        // No visible node (e.g. the robot fell under the floor): no path instead of an error
+        if (startNode == null || endNode == null) return new List<Vector3>();
         var frontier = new PriorityQueue<Node>();
         var cameFrom = new Dictionary<Node, Node>();
         var costSoFar = new Dictionary<Node, float>();

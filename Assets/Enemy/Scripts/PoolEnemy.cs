@@ -41,4 +41,14 @@ public class PoolEnemy : MonoBehaviour
         auxEnemy.SetActive(true);
         return auxEnemy;
     }
+    // How many robots from this pool are currently alive in the scene
+    public int GetActiveCount()
+    {
+        int count = 0;
+        foreach (var enemy in enemyList)
+        {
+            if (enemy.activeSelf) count++;
+        }
+        return count;
+    }
 }

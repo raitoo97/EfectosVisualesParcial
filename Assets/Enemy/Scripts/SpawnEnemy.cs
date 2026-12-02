@@ -11,6 +11,8 @@ public class SpawnEnemy : MonoBehaviour
     [SerializeField] private float aggressionRamp = 0.98f;
     [SerializeField] private int maxExtraSpawns = 3;
     [SerializeField]private int enemiesAliveInWave = 0;
+    [Header("Limit")]
+    [SerializeField] private int maxEnemiesAlive = 3;
     float pressureTimer = 0f;
     float maxPressureTime = 20f;
     private void Update()
@@ -36,6 +38,8 @@ public class SpawnEnemy : MonoBehaviour
             enemiesAliveInWave = spawnCount;
             for (int i = 0; i < spawnCount; i++)
             {
+                // Never more than maxEnemiesAlive robots at the same time (all spawners share the same pool)
+                yield return new WaitUntil(() => PoolEnemy.instance.GetActiveCount() < maxEnemiesAlive);
                 SpawnEnemyUnit();
                 float stagger = Random.Range(1f, 2f);
                 yield return new WaitForSeconds(stagger);
