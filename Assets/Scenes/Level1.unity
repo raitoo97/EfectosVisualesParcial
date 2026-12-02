@@ -30837,12 +30837,6 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 514529103}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &516271920 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 380719835055924830, guid: d2ce60d005c860b4195163f1cb3a48c2,
-    type: 3}
-  m_PrefabInstance: {fileID: 204886977}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &516271922 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8332126535176478156, guid: d2ce60d005c860b4195163f1cb3a48c2,
@@ -49237,6 +49231,7 @@ MonoBehaviour:
     - {fileID: 11400000, guid: e2915718247b2e84d823a896a003891a, type: 2}
     - {fileID: 11400000, guid: de91f1caff3de39429db38895dd25c3c, type: 2}
     - {fileID: 11400000, guid: d13efd2a6a4a814468b02679035bb409, type: 2}
+    - {fileID: 11400000, guid: 42d1fbbb17170c041a77225b86af63a1, type: 2}
     m_Events:
     - m_PersistentCalls:
         m_Calls:
@@ -49359,6 +49354,20 @@ MonoBehaviour:
         - m_Target: {fileID: 1524215316}
           m_TargetAssemblyTypeName: CinematicDirector, Assembly-CSharp
           m_MethodName: ActivateSoldiers
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1524215316}
+          m_TargetAssemblyTypeName: CinematicDirector, Assembly-CSharp
+          m_MethodName: FinishFirstCinematic
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
@@ -52064,12 +52073,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 2121392879}
   m_SourcePrefab: {fileID: 100100000, guid: a4b46c301a5f0424390b7b9281c795eb, type: 3}
---- !u!1 &792248291 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 380719835055924830, guid: d2ce60d005c860b4195163f1cb3a48c2,
-    type: 3}
-  m_PrefabInstance: {fileID: 760360854344679909}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &792248293 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8332126535176478156, guid: d2ce60d005c860b4195163f1cb3a48c2,
@@ -95692,11 +95695,7 @@ MonoBehaviour:
   - {fileID: 116296131}
   - {fileID: 1362273293}
   - {fileID: 33175194}
-  tempEnemies:
-  - {fileID: 7724002057190380541}
-  - {fileID: 516271920}
-  - {fileID: 1908230573}
-  - {fileID: 792248291}
+  tempEnemies: []
   doorRef: {fileID: 2968942185166223030}
   nodes:
   - {fileID: 1291865708}
@@ -116618,12 +116617,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8526023812587572729, guid: 9c4ec02d0fa046244ac31f52d9fc9ab5,
     type: 3}
   m_PrefabInstance: {fileID: 1907935538}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1908230573 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 380719835055924830, guid: d2ce60d005c860b4195163f1cb3a48c2,
-    type: 3}
-  m_PrefabInstance: {fileID: 35092974}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1908230575 stripped
 Transform:
@@ -146940,12 +146933,6 @@ Transform:
   - {fileID: 5407442131511484551}
   m_Father: {fileID: 3418356967052949749}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &7724002057190380541 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 380719835055924830, guid: d2ce60d005c860b4195163f1cb3a48c2,
-    type: 3}
-  m_PrefabInstance: {fileID: 3749494370441014506}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7724002057190380543 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8332126535176478156, guid: d2ce60d005c860b4195163f1cb3a48c2,

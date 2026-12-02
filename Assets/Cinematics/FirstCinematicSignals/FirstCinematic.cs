@@ -10,6 +10,7 @@ public class FirstCinematic
     private Animator[] _soldiersAnimator;
     private Enemy[] _activateEnemies;
     private GameObject _bossDoorRef;
+    private Coroutine _waterRoutine;
     public FirstCinematic(Transform waterDrop,MonoBehaviour monoBehaviour, Animator bossAnimator, Animator[] soldiersAnimator, Enemy[] activateEnemies,GameObject bossDoorRef)
     {
         _monoBehaviour = monoBehaviour;
@@ -23,7 +24,7 @@ public class FirstCinematic
     }
     public void StartCinematic()
     {
-        _monoBehaviour.StartCoroutine(WaterDrop());
+        _waterRoutine = _monoBehaviour.StartCoroutine(WaterDrop());
     }
     public void AcitvateBoss()
     {
@@ -53,6 +54,13 @@ public class FirstCinematic
     public void CloseBossDoor()
     {
         _bossDoorRef?.GetComponent<Animator>()?.SetTrigger("CloseDoor");
+    }
+    // Called at the end of the cinematic (also when it is skipped): leaves everything in its final state
+    public void FinishCinematic()
+    {
+        if (_waterRoutine != null) _monoBehaviour.StopCoroutine(_waterRoutine);
+        if (_waterDrop != null) GameObject.Destroy(_waterDrop.gameObject);
+        if (_bossAnimator != null) _bossAnimator.gameObject.SetActive(false);
     }
     IEnumerator WaterDrop()
     {
