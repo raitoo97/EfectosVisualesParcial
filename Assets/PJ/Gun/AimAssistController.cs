@@ -13,12 +13,10 @@ public class AimAssistController : MonoBehaviour
     {
         if (Input.GetMouseButton(1))
         {
-            Debug.Log("Buscando objetivo...");
             FindBestTarget();
 
             if (currentTarget != null)
             {
-                Debug.Log("Objetivo encontrado: " + currentTarget.name);
                 ApplyAimAssist();
             }
         }
