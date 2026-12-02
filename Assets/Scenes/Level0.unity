@@ -709722,6 +709722,7 @@ GameObject:
   - component: {fileID: 1298569976}
   - component: {fileID: 1298569975}
   - component: {fileID: 1298569974}
+  - component: {fileID: 1298569977}
   m_Layer: 5
   m_Name: Boton_Saltar
   m_TagString: Untagged
@@ -709843,6 +709844,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1298569972}
   m_CullTransparentMesh: 1
+--- !u!114 &1298569977
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1298569972}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e953f122de2c404b8f25c772e7c48bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clipName: UIConfirmButton
+  volume: 0.5
 --- !u!1 &1299625372
 GameObject:
   m_ObjectHideFlags: 0
@@ -721039,9 +721054,9 @@ RectTransform:
   - {fileID: 804494809}
   m_Father: {fileID: 2001669692}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0.5}
-  m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -500}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: 0, y: 60}
   m_SizeDelta: {x: -300, y: 41}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &1315944458
@@ -721964,6 +721979,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: bb23321beec785b4f9547362cbb7d460, type: 3}
   - {fileID: 8300000, guid: c5cfa7870a69af841954c07ac9e8f38a, type: 3}
   - {fileID: 8300000, guid: cacfccd99762c4f40a7bc68f9736c158, type: 3}
+  - {fileID: 8300000, guid: 768c8adc690ac5c41b129b92c65a2397, type: 3}
   Pool_Size: 36
 --- !u!4 &1331428858
 Transform:
@@ -1086327,6 +1086343,7 @@ GameObject:
   - component: {fileID: 1951297542}
   - component: {fileID: 1951297541}
   - component: {fileID: 1951297540}
+  - component: {fileID: 1951297543}
   m_Layer: 5
   m_Name: Boton_Reanudar
   m_TagString: Untagged
@@ -1086448,6 +1086465,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1951297538}
   m_CullTransparentMesh: 1
+--- !u!114 &1951297543
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1951297538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e953f122de2c404b8f25c772e7c48bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clipName: UIConfirmButton
+  volume: 0.5
 --- !u!1 &1951669239
 GameObject:
   m_ObjectHideFlags: 0
@@ -1111755,6 +1111786,7 @@ GameObject:
   - component: {fileID: 2026151168}
   - component: {fileID: 2026151167}
   - component: {fileID: 2026151166}
+  - component: {fileID: 2026151169}
   m_Layer: 5
   m_Name: Boton_Menu
   m_TagString: Untagged
@@ -1111876,6 +1111908,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2026151164}
   m_CullTransparentMesh: 1
+--- !u!114 &2026151169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2026151164}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e953f122de2c404b8f25c772e7c48bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clipName: UIConfirmButton
+  volume: 0.5
 --- !u!1 &2027490060
 GameObject:
   m_ObjectHideFlags: 0
@@ -1431366,7 +1431412,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4505587643438850466}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0021394603, y: -0.9938061, z: 0.10939442, w: 0.01943618}
+  m_LocalRotation: {x: 0.0021394603, y: -0.9938061, z: 0.109394446, w: 0.01943618}
   m_LocalPosition: {x: 0.058675647, y: 1.751764, z: 1.4995184}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1515468,6 +1515514,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   nextScene: Level1
+  nextSceneIndex: 2
   loadingScreen: {fileID: 2001669693}
   fadeDuration: 0.5
   escapeTimer: {fileID: 695894489}
