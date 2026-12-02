@@ -91,6 +91,8 @@ public class Player : MonoBehaviour,ITakeDamage ,IHealthLife
         // Hide the weapon (same object the cinematics hide)
         Gun gun = FindObjectOfType<Gun>();
         if (gun != null) gun.gameObject.SetActive(false);
+        // Hide the crosshair too
+        if (CanvasManager.instance != null) CanvasManager.instance.HideAim();
         // The camera falls to the floor, to the side
         PlayerCameraMovement cameraMovement = FindObjectOfType<PlayerCameraMovement>();
         if (cameraMovement != null) cameraMovement.PlayDeathFall();

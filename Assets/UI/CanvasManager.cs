@@ -96,4 +96,10 @@ public class CanvasManager : MonoBehaviour
     {
         _animator.SetTrigger("FadeOut");
     }
+    // Called when the player dies: the crosshair should not float while falling
+    public void HideAim()
+    {
+        if (_aim != null)
+            _aim.SetActive(false);
+    }
 }
